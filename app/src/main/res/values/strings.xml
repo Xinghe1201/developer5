@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础通用 -->
+    <string name="app_name">Developer5_2</string>
+    <string name="avatar_description">用户头像</string>
+
+    <!-- 登录相关 -->
+    <string name="not_logged_in">未登录</string>
+    <string name="login_state_logged_in">已登录</string>
+    <string name="simulate_login">模拟登录</string>
+    <string name="logout">退出登录</string>
+
+    <!-- 底部导航 -->
+    <string name="nav_home">主页</string>
+    <string name="nav_personal">个人中心</string>
+
+    <!-- 个人中心-用户信息 -->
+    <string name="user_id_label">用户ID：</string>
+    <string name="surgery_name_label">手术名称：</string>
+    <string name="rehab_stage_label">康复阶段：</string>
+    <string name="default_surgery_name">膝关节置换术</string>
+    <string name="default_rehab_stage">中期（4-6周）</string>
+
+    <!-- 训练计划 -->
+    <string name="my_train_plans">我的训练计划</string>
+    <string name="default_plan_name">膝关节康复计划（中期）</string>
+    <string name="detail">详情</string>
+
+    <string name="user_id_format">用户ID：%s</string>
+    <string name="surgery_name_format">手术名称：%s</string>
+    <string name="rehab_stage_format">康复阶段：%s</string>
+</resources>
